@@ -2,17 +2,6 @@
 
 **Software Engineering Student · Full-Stack Developer**
 
-I build reliable full-stack web applications, practical developer/QA tools, and transparent Web2/Web3 systems—mostly with **TypeScript**, **Next.js**, and **Express.js**.
-
----
-
-### About Me
-
-- 🎓 Majoring in **Software Engineering**
-- 🛠️ Focused on **full-stack TypeScript** development (`Next.js`, `React`, `Node.js`, `Express.js`)
-- 🧪 Interested in clean architecture, security-minded APIs, and **QA/developer automation tools**
-- 🌐 Exploring **Web3 / smart contracts** (`Solidity`, `Hardhat`) and real-world system workflows
-
 ---
 
 ### Tech Stack
@@ -21,6 +10,7 @@ I build reliable full-stack web applications, practical developer/QA tools, and 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
