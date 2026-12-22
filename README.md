@@ -1,68 +1,100 @@
-# Hi, I'm Nguyễn Cao Đỉnh 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="Nguyễn Cao Đỉnh — Full-Stack Developer" width="100%" />
+</p>
 
-**Software Engineering Student · Full-Stack Developer**
+<br/>
 
----
+## Featured Project
 
-### Tech Stack
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/ngcaodinh/DCP">DCP — Decentralized Charity Platform</a></h3>
+      <p>
+        Hybrid Web2/Web3 platform designed to make charity donation flows <strong>transparent, auditable, and accountable</strong> — combining a Next.js frontend, Express.js API, MongoDB/Redis, and Solidity smart contracts on Polygon Amoy.
+      </p>
+      <ul>
+        <li><strong>Full-Stack &amp; Smart Contracts:</strong> Next.js 14 frontend, Express.js REST API, ERC-20 charity token, Quadratic Funding-inspired ranking, and multisig disbursement vaults.</li>
+        <li><strong>Security &amp; Roles:</strong> JWT &amp; Google OAuth authentication, Helmet, CORS, CSRF protection, rate limiting, and role-based workflows (donors, charities, admins, regulators).</li>
+        <li><strong>Production-Ready Setup:</strong> Docker &amp; Docker Compose stack, Nginx reverse proxy configs, environment templates, and E2E test suite.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+        <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <p>
+        <a href="https://github.com/ngcaodinh/DCP"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-**Languages**
+<br/>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+## Tech Stack
 
-**Frontend & Backend**
+<table>
+  <tr>
+    <td width="180"><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend &amp; Backend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; Infra</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tools &amp; Web3</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black" alt="Hardhat" />
+    </td>
+  </tr>
+</table>
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+<br/>
 
-**Data & Infrastructure**
+## GitHub Activity
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
-**Tools & Web3**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black)
-
----
-
-### Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[DCP](https://github.com/ngcaodinh/DCP)** | Hybrid Web2/Web3 decentralized charity platform with transparent donation tracking, ranking logic, and multisig disbursement on Polygon Amoy. | Next.js · Express · TypeScript · MongoDB · Redis · Solidity · Docker |
-| **[HMS](https://github.com/ngcaodinh/HMS)** | Workflow-driven hospital management system spanning reception, queues, examination, lab, inpatient care, pharmacy, billing, and RBAC. | Next.js · Express · TypeScript · Prisma · MySQL · Socket.IO · Zod |
-| **[Usecase_tool-](https://github.com/ngcaodinh/Usecase_tool-)** | StarUML extension that generates UML use case diagrams from text specs with rule validation and directional layout refinement. | JavaScript · StarUML API · RSA |
-| **[tool-TestLink](https://github.com/ngcaodinh/tool-TestLink)** | Modern web dashboard wrapping TestLink 1.9.16 XML-RPC API and MySQL for faster daily QA workflows. | Python · Flask · HTML · CSS |
-| **[tool-mantis](https://github.com/ngcaodinh/tool-mantis)** | Flask web utility for bulk-importing JSON bug reports into MantisBT 2.25.x with real-time progress tracking. | Python · Flask · HTML |
-| **[Restaurant_PHP](https://github.com/ngcaodinh/Restaurant_PHP)** | Restaurant management platform built with pure PHP MVC architecture, AJAX menu browsing, cart, orders, and an admin dashboard. | PHP · MySQL · JavaScript · CSS |
-| **[Website_VietScape_Adventures](https://github.com/ngcaodinh/Website_VietScape_Adventures)** | Responsive static website showcasing adventure travel experiences across Vietnam. | HTML · CSS · JavaScript |
-
----
-
-### GitHub Stats
-
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ngcaodinh&show_icons=true&hide_border=true&bg_color=00000000&title_color=1165E2&icon_color=1165E2&text_color=64748B&include_all_commits=true" height="155" alt="ngcaodinh's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngcaodinh&layout=compact&hide_border=true&bg_color=00000000&title_color=1165E2&text_color=64748B&langs_count=8" height="155" alt="Top Languages" />
 </p>
 
----
+<br/>
 
-<sub>Always learning, building, and shipping clean software.</sub>
+<p align="center">
+  <sub>© Nguyễn Cao Đỉnh · <a href="https://github.com/ngcaodinh">github.com/ngcaodinh</a></sub>
+</p>

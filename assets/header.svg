@@ -1,0 +1,50 @@
+<svg width="100%" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nguyễn Cao Đỉnh - Software Engineering Student · Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111C38"/>
+      <stop offset="100%" stop-color="#1165E2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="220" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#glow)"/>
+
+  <!-- Subtle decorative code lines on the right -->
+  <g transform="translate(880, 56)" opacity="0.22">
+    <rect x="0" y="0" width="240" height="108" rx="10" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.25"/>
+    <circle cx="18" cy="18" r="4" fill="#93C5FD"/>
+    <circle cx="32" cy="18" r="4" fill="#60A5FA"/>
+    <circle cx="46" cy="18" r="4" fill="#38BDF8"/>
+    <rect x="18" y="38" width="90" height="6" rx="3" fill="#FFFFFF"/>
+    <rect x="18" y="54" width="170" height="6" rx="3" fill="#93C5FD"/>
+    <rect x="18" y="70" width="135" height="6" rx="3" fill="#FFFFFF"/>
+    <rect x="18" y="86" width="110" height="6" rx="3" fill="#60A5FA"/>
+  </g>
+
+  <!-- Main content -->
+  <g transform="translate(64, 72)">
+    <rect x="0" y="0" width="56" height="4" rx="2" fill="url(#accent)"/>
+    <text x="0" y="48" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">
+      Nguyễn Cao Đỉnh
+    </text>
+    <text x="0" y="84" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1" letter-spacing="0.3">
+      Software Engineering Student  ·  Full-Stack Developer
+    </text>
+    <text x="0" y="112" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#7DD3FC" letter-spacing="0.6">
+      TypeScript  /  Next.js  /  Express.js  /  Rust  /  Solidity
+    </text>
+  </g>
+</svg>
