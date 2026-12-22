@@ -89,7 +89,7 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ngcaodinh&show_icons=true&hide_border=true&bg_color=00000000&title_color=1165E2&icon_color=1165E2&text_color=64748B&include_all_commits=true" height="155" alt="ngcaodinh's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ngcaodinh&show_icons=true&hide_border=true&bg_color=00000000&title_color=1165E2&icon_color=1165E2&text_color=64748B" height="155" alt="ngcaodinh's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngcaodinh&layout=compact&hide_border=true&bg_color=00000000&title_color=1165E2&text_color=64748B&langs_count=8" height="155" alt="Top Languages" />
 </p>
 
